@@ -13,7 +13,7 @@ allprojects{
 Step 2. Add the dependency (module gradle file):
 ```gradle
 dependencies {
-    compile 'com.github.User:Repo:Tag'
+    compile 'com.github.PauloEnoque:Nahu:beta'
 }
 ```
 **That's it!**
